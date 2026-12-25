@@ -1,5 +1,7 @@
 # Bitcoin supply provenance
 
+Zenodo: [doi:10.5281/zenodo.24708105](https://doi.org/10.5281/zenodo.24708105) (all versions).
+
 Yitzchak Shmalo
 
 Every unspent satoshi of the Bitcoin chain, traced first-in-first-out through the transaction graph to the block that mined it or collected it as a fee, and the live supply reconciled against the issuance schedule. At height 396,249 (February 2016):
