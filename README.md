@@ -11,7 +11,7 @@ Every unspent satoshi of the Bitcoin chain, traced first-in-first-out through th
 - The full-state streaming run and an incremental pipeline (a subset run merged into a checkpoint at 381,249, the sharded store from 382,499) give the same state digest at nine heights from 381,249 to 391,249, and two separately written implementations of the transfer rule agree at every 10,000-block checkpoint to 319,999.
 - The sharded store applies a stretch of 1,250 blocks writing 342 MB in 16 s, against 1,571 MB and 89 s for a whole-state rewrite, with the incremental step on one stretch using at most 0.40 GB of memory (the full-state streaming run peaks at about 5 GB at this height). The recorded results of each check are in `results/`; the engine and the store are not released.
 
-The paper (`main.tex`, `main.pdf`) states the transfer rule, the results, the checks and the cost. No address is named and no addresses are clustered; the released tables are aggregates by block and by era.
+The paper (`main.tex`, [`main.pdf`](main.pdf)) states the transfer rule, the results, the checks and the cost. No address is named and no addresses are clustered; the released tables are aggregates by block and by era.
 
 ## The overall goal
 
